@@ -5,7 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [1.2.0] - 2026-12-26
+
+### Added
+- Expanded README documentation for the two-sided disassembly line balancing instances using `Descriptions of instance set.docx`.
+- Tracked `Descriptions of instance set.docx` as the source instance description.
+- Added the team GitHub repositories link and a document index entry for the DOCX description.
+
+### Changed
+- Corrected conference metadata for reference [2] and standardized README formatting.
 
 ## [1.1.0] - 2026-10-21
 
