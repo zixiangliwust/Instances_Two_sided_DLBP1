@@ -5,6 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.0] - 2027-01-01
+
+### Added
+- `Instances_setup_0.25_variability/`, `Instances_setup_0.50_variability/`, `Instances_setup_0.75_variability/` and `Instances_setup_1.00_variability/` — 352 two-sided disassembly instances with sequence-dependent setup times from Çil, Kızılay, Li and Öztop (2022). Each source file that listed several cycle times was split into one file per cycle time.
+
 ## [1.2.0] - 2026-12-26
 
 ### Added
